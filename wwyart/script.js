@@ -591,7 +591,7 @@ function cardHTML(p) {
             ${priceTipHtml}
           </span>
         </div>
-        <a class="card-rating" href="https://t.me/dhdhdiebfbwid" target="_blank" rel="noopener" aria-label="See ${p.reviews} customer reviews on Telegram">
+        <a class="card-rating" href="https://t.me/v_xyx" target="_blank" rel="noopener" aria-label="See ${p.reviews} customer reviews on Telegram">
           <span class="stars" role="img" aria-label="${p.rating.toFixed(2)} out of 5">
             <span class="stars-back">★★★★★</span>
             <span class="stars-front" style="width:${Math.max(0, Math.min(100, (p.rating / 5) * 100)).toFixed(2)}%">★★★★★</span>
@@ -1296,7 +1296,7 @@ function openOrderCopied(summary) {
         </li>
       </ol>
 
-      <a class="tg-btn order-tg" href="https://t.me/dhdhdiebfbwid" target="_blank" rel="noopener">
+      <a class="tg-btn order-tg" href="https://t.me/v_xyx" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M9.78 16.37 9.6 20.1c.26 0 .38-.11.52-.24l2.5-2.38 5.18 3.79c.95.52 1.63.25 1.88-.88l3.41-15.96c.33-1.41-.5-1.96-1.43-1.62L1.94 9.53c-1.38.55-1.36 1.32-.24 1.67l5.08 1.58 11.8-7.43c.56-.34 1.06-.15.65.2L9.78 16.37Z"/></svg>
         <span>Open Telegram Chat</span>
       </a>
@@ -1535,7 +1535,7 @@ function openDetails(product) {
         </div>
         <div class="pd-note-row">
           <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M9.78 16.37 9.6 20.1c.26 0 .38-.11.52-.24l2.5-2.38 5.18 3.79c.95.52 1.63.25 1.88-.88l3.41-15.96c.33-1.41-.5-1.96-1.43-1.62L1.94 9.53c-1.38.55-1.36 1.32-.24 1.67l5.08 1.58 11.8-7.43c.56-.34 1.06-.15.65.2L9.78 16.37Z"/></svg>
-          <span>Need help? Message us on Telegram — <a class="pd-note-link" href="https://t.me/dhdhdiebfbwid" target="_blank" rel="noopener">t.me/v_xyx</a>. Always online, always ready to help.</span>
+          <span>Need help? Message us on Telegram — <a class="pd-note-link" href="https://t.me/v_xyx" target="_blank" rel="noopener">t.me/v_xyx</a>. Always online, always ready to help.</span>
         </div>
       </div>
     </div>
