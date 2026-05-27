@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>WorldWidePuff</title>
+<link rel="icon" type="image/svg+xml" href="worldwidepuff-logo.png" />
+<link rel="apple-touch-icon" href="worldwidepuff-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Sticky marquee ticker -->
+<div class="marquee-bar">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- Brand nav -->
+<header class="nav">
+  <button class="icon-btn" id="openMenu" aria-label="Menu">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <a class="brand" href="#" aria-label="Home">
+    <img src="worldwidepuff-logo.png" alt="Logo" />
+  </a>
+  <div class="nav-right">
+    <a class="nav-faq" href="#faq" aria-label="FAQ">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.8.4-1 .9-1 1.7"/><circle cx="12" cy="17" r="0.9" fill="currentColor"/></svg>
+      <span>FAQ</span>
+    </a>
+    <button class="icon-btn cart-btn" id="openCart" aria-label="Cart">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- Deal banner -->
+<section class="deal" id="dealBanner">
+  <div class="deal-grain"></div>
+  <div class="deal-inner">
+    <span class="deal-tag">
+      <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      Limited
+    </span>
+    <div class="deal-main">
+      <p class="deal-text">Buy one, get a second for <strong>$15</strong>. Free shipping on us.</p>
+      <div class="deal-timer" id="dealTimer" aria-label="Deal countdown">
+        <span class="deal-timer-label">Ends in</span>
+        <span class="deal-box"><span id="dd">00</span><em>d</em></span>
+        <span class="deal-box"><span id="dh">00</span><em>h</em></span>
+        <span class="deal-box"><span id="dm">00</span><em>m</em></span>
+        <span class="deal-box"><span id="ds">00</span><em>s</em></span>
+      </div>
+    </div>
+    <button class="deal-close" id="dealClose" aria-label="Dismiss">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- Hero / intro -->
+<section class="hero">
+  <img class="hero-logo" src="worldwidepuff-logo.png" alt="WorldWideWorldWidePuffWorldWideWorldWidePuffWorldWidePuffWorldWideWorldWidePuffWorldWidePuff" />
+  <div class="hero-links">
+    <a class="tg-btn" href="https://t.me/dhdhdiebfbwid" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M9.78 16.37 9.6 20.1c.26 0 .38-.11.52-.24l2.5-2.38 5.18 3.79c.95.52 1.63.25 1.88-.88l3.41-15.96c.33-1.41-.5-1.96-1.43-1.62L1.94 9.53c-1.38.55-1.36 1.32-.24 1.67l5.08 1.58 11.8-7.43c.56-.34 1.06-.15.65.2L9.78 16.37Z"/></svg>
+      <span>t.me/v_xyx</span>
+    </a>
+  </div>
+</section>
+
+<!-- Plug Discounts (collapsible announcement) -->
+<section class="plug" id="plug" aria-label="Plug Discounts">
+  <button class="plug-banner" type="button" id="plugToggle" aria-expanded="false" aria-controls="plugBody">
+    <span class="plug-banner-left">
+      <span class="plug-banner-text">
+        <span class="plug-banner-kicker">Plug Discounts</span>
+        <span class="plug-banner-sub">Tap To Reveal</span>
+      </span>
+    </span>
+    <span class="plug-banner-cta" aria-hidden="true">
+      <span class="plug-banner-label">View</span>
+      <svg class="plug-chevron" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+    </span>
+  </button>
+  <div class="plug-body" id="plugBody" aria-hidden="true">
+    <div class="plug-body-inner">
+      <div class="plug-disclaimer" role="note">
+        <span class="plug-disclaimer-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+        </span>
+        <span class="plug-disclaimer-text">
+          <strong>Limit: 1 box per customer, per week.</strong>
+          Shipping more than that is too risky — any additional boxes will be declined.
+        </span>
+      </div>
+      <div class="grid plug-grid" id="plugGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Search -->
+<div class="search-wrap">
+  <div class="search">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input id="searchInput" type="text" placeholder="Search flavors" autocomplete="off" />
+  </div>
+</div>
+
+<!-- Categories + sort -->
+<div class="chips-bar">
+  <nav class="chips" id="chips" aria-label="Categories">
+    <button class="chip" data-category="all">All</button>
+    <button class="chip active" data-category="disposable-thc">Disposables<span class="chip-sep" aria-hidden="true">/</span><span class="chip-tag chip-tag-thc">THC</span></button>
+    <button class="chip" data-category="disposable-nicotine">Disposables<span class="chip-sep" aria-hidden="true">/</span><span class="chip-tag chip-tag-nic">Nicotine</span></button>
+    <button class="chip" data-category="edible-thc">Edibles<span class="chip-sep" aria-hidden="true">/</span><span class="chip-tag chip-tag-thc">THC</span></button>
+  </nav>
+  <div class="sort-wrap" id="sortWrap">
+    <button class="sort-btn" id="sortBtn" type="button" aria-label="Sort" aria-haspopup="true" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 6h18"/><path d="M6 12h12"/><path d="M10 18h4"/></svg>
+      <span class="sort-btn-label">Sort</span>
+    </button>
+    <div class="sort-menu" id="sortMenu" role="menu" hidden>
+      <button class="sort-option active" type="button" role="menuitem" data-sort="featured">Featured</button>
+      <button class="sort-option" type="button" role="menuitem" data-sort="bestsellers">Best Sellers</button>
+      <button class="sort-option" type="button" role="menuitem" data-sort="newest">Newest</button>
+      <button class="sort-option" type="button" role="menuitem" data-sort="price-asc">Price: Low</button>
+      <button class="sort-option" type="button" role="menuitem" data-sort="price-desc">Price: High</button>
+      <button class="sort-option" type="button" role="menuitem" data-sort="az">A – Z</button>
+    </div>
+  </div>
+</div>
+
+<!-- Product grid -->
+<main>
+  <section class="grid" id="grid"></section>
+  <p class="empty" id="emptyState" hidden>No products match your search.</p>
+</main>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <h2>Be first on new drops</h2>
+  <p>Rare flavors. Restocks. Member-only releases.</p>
+  <form id="newsletterForm" class="nl-form" novalidate>
+    <input type="email" id="nlEmail" placeholder="Your email" required />
+    <button type="submit" class="btn primary">Join</button>
+  </form>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="faq-head">
+    <span class="faq-kicker">Questions?</span>
+    <h2 class="faq-title">FAQ</h2>
+  </div>
+  <div class="faq-list">
+    <details class="faq-item">
+      <summary>Where can I get it shipped to?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Front door, mailbox, local store, lockers, and other options.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Why does my card decline when I try to order?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>CashApp cards and prepaid gift cards purchased in-store are not accepted and will be declined.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What payment methods do you accept?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Visa, Mastercard, PayPal, Paysafecard, Google Pay, Apple Pay, and other local methods through G2A.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How long does shipping take?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>2–4 days for US orders. 5–7 days for international orders.</p>
+    </details>
+    <details class="faq-item">
+      <summary>When does my package get shipped?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Within 1–2 days after payment is confirmed.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Will I be asked for a signature or ID upon delivery?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>No ID. No signature. Discreet.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Do you offer bulk orders?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Yes. Contact support for bulk pricing.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Is a tracking number included?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Yes. A tracking number is included with every order so you know exactly when your package arrives.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How do you package the product?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Your product is sealed in a snack bag with filling, placed in a plain box with normal labels. No extra cost.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What happens if my package gets stopped at customs?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>Nothing happens to you. You will be refunded + compensation. Reship is available if you want one.</p>
+    </details>
+    <details class="faq-item">
+      <summary>What will it say on my bank statement?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>It will show as “G2A.com” or “G2A”.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Why only gift cards?<span class="faq-chev" aria-hidden="true"></span></summary>
+      <p>It shows up as “G2A” on your bank statement. Discreet.</p>
+    </details>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <a class="foot-brand" href="#" aria-label="Home">
+    <img src="worldwidepuff-logo.png" alt="Logo" />
+  </a>
+  <div class="foot-links">
+    <a href="#faq">Shipping</a>
+    <a href="#faq">Returns</a>
+    <a href="https://t.me/dhdhdiebfbwid" target="_blank" rel="noopener">Contact</a>
+    <a href="#faq">FAQ</a>
+  </div>
+  <div class="foot-legal">All rights reserved. 21+ only.</div>
+</footer>
+
+<!-- ============ Drawers / Modals ============ -->
+<div class="overlay" id="overlay" hidden></div>
+
+<!-- Menu drawer (left) -->
+<aside class="drawer drawer-left" id="menuDrawer" hidden aria-label="Menu">
+  <div class="drawer-head">
+    <span class="drawer-title">Menu</span>
+    <button class="icon-btn" data-close aria-label="Close">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <nav class="menu-links">
+    <a href="#">Shop</a>
+    <a href="#">New Drops</a>
+    <a href="#">Best Sellers</a>
+    <a href="#">Flavors</a>
+    <a href="#">About</a>
+    <a href="#">Support</a>
+  </nav>
+</aside>
+
+<!-- Cart drawer (right) -->
+<aside class="drawer drawer-right" id="cartDrawer" hidden aria-label="Cart">
+  <div class="drawer-head">
+    <span class="drawer-title">Your Cart</span>
+    <button class="icon-btn" data-close aria-label="Close">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+  </div>
+  <div class="cart-body" id="cartBody"></div>
+  <div class="cart-foot">
+    <div class="cart-lines" id="cartLines"></div>
+    <button class="btn primary full" id="checkoutBtn">Checkout</button>
+    <div class="cart-note" id="cartNote">Free shipping on 2+ items</div>
+  </div>
+</aside>
+
+<!-- Product details modal -->
+<div class="modal" id="detailsModal" hidden aria-label="Product Details">
+  <div class="modal-inner" id="detailsInner"></div>
+</div>
+
+<!-- Flavor picker modal -->
+<div class="modal" id="flavorModal" hidden aria-label="Choose Flavor">
+  <div class="modal-inner" id="flavorInner"></div>
+</div>
+
+<!-- Country / shipping modal -->
+<div class="modal" id="countryModal" hidden aria-label="Select Country">
+  <div class="modal-inner" id="countryInner"></div>
+</div>
+
+<!-- Order copied modal -->
+<div class="modal" id="orderModal" hidden aria-label="Order Copied">
+  <div class="modal-inner" id="orderInner"></div>
+</div>
+
+<!-- Telegram gate -->
+<div class="tg-gate" id="tgGate" hidden aria-label="Telegram Required">
+  <div class="tg-card">
+    <div class="tg-glow"></div>
+    <div class="tg-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M9.78 16.37 9.6 20.1c.26 0 .38-.11.52-.24l2.5-2.38 5.18 3.79c.95.52 1.63.25 1.88-.88l3.41-15.96c.33-1.41-.5-1.96-1.43-1.62L1.94 9.53c-1.38.55-1.36 1.32-.24 1.67l5.08 1.58 11.8-7.43c.56-.34 1.06-.15.65.2L9.78 16.37Z"/></svg>
+    </div>
+    <div class="tg-kicker">Telegram Required</div>
+    <h3 class="tg-title">Orders are placed on Telegram</h3>
+    <p class="tg-sub">To place an order, you must have Telegram and join the official channel below.</p>
+    <a class="tg-channel" href="https://t.me/dhdhdiebfbwid" target="_blank" rel="noopener">
+      <span class="tg-channel-dot"></span>
+      <span>t.me/v_xyx</span>
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg>
+    </a>
+    <button class="tg-ok" id="tgOk" disabled>
+      <span class="tg-ok-progress" id="tgProgress"></span>
+      <span class="tg-ok-label" id="tgLabel">Continue in 5</span>
+    </button>
+  </div>
+</div>
+
+<!-- Toasts -->
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

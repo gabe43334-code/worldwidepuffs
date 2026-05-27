@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 200" role="img" aria-label="PUFFED">
+  <defs>
+    <linearGradient id="puffedBadgeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ed2ff"/>
+      <stop offset="100%" stop-color="#1aa6f0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(100,100)">
+    <polygon
+      points="0,-75 19.16,-58.95 44.08,-60.66 50.16,-36.43 71.35,-23.18 62,0 71.35,23.18 50.16,36.43 44.08,60.66 19.16,58.95 0,75 -19.16,58.95 -44.08,60.66 -50.16,36.43 -71.35,23.18 -62,0 -71.35,-23.18 -50.16,-36.43 -44.08,-60.66 -19.16,-58.95"
+      fill="url(#puffedBadgeGrad)"
+      stroke="url(#puffedBadgeGrad)"
+      stroke-width="18"
+      stroke-linejoin="round"
+    />
+    <path d="M-30 3 L-8 25 L32 -22"
+      stroke="#ffffff"
+      stroke-width="14"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      fill="none"
+    />
+  </g>
+  <text x="215" y="100"
+    dominant-baseline="central"
+    fill="#ffffff"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-weight="800"
+    font-size="128"
+    letter-spacing="4">PUFFED</text>
+</svg>
